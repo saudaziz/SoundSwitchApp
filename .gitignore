@@ -1,6 +1,27 @@
+# Gradle and local Android files
 .gradle/
 build/
 app/build/
+.kotlin/
 local.properties
+*.log
+captures/
+.externalNativeBuild/
+.cxx/
+*.aab
+*.apk
+!SoundSwitch-*.apk
+output-metadata.json
+
+# IDE files
 *.iml
 .idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Private signing and service files
+*.jks
+*.keystore
+google-services.json
+*.hprof
