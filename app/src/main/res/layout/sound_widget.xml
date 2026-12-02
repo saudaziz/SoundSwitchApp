@@ -1,0 +1,23 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:padding="8dp"
+    android:background="@drawable/widget_background">
+    <LinearLayout android:id="@+id/bluetooth_control" style="@style/WidgetControl">
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_bluetooth" android:contentDescription="Bluetooth settings" />
+        <TextView style="@style/WidgetTitle" android:text="Bluetooth" />
+        <TextView style="@style/WidgetStatus" android:text="SETTINGS" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/ring_control" style="@style/WidgetControl">
+        <ImageView android:id="@+id/ring_icon" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_ring" android:contentDescription="Toggle ringer" />
+        <TextView style="@style/WidgetTitle" android:text="Ring" />
+        <TextView android:id="@+id/ring_status" style="@style/WidgetStatus" android:text="NORMAL" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/media_control" style="@style/WidgetControl">
+        <ImageView android:id="@+id/media_icon" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_media" android:contentDescription="Toggle media mute" />
+        <TextView style="@style/WidgetTitle" android:text="Media" />
+        <TextView android:id="@+id/media_status" style="@style/WidgetStatus" android:text="ON" />
+    </LinearLayout>
+</LinearLayout>
